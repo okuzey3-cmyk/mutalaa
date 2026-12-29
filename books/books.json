@@ -1,6 +1,17 @@
 {
  "kitaplar": [
   {
+   "id": "aydaki-yarasa-adamlar",
+   "title": "Aydaki Yarasa Adamlar",
+   "alt": "Haberin, Tasarımın, Algoritmanın ve Verinin Resimli Hikâyesi",
+   "author": "",
+   "kelime": 7088,
+   "renk": [
+    "#24476b",
+    "#0a1626"
+   ]
+  },
+  {
    "id": "garajdan-dunyaya",
    "title": "Garajdan Dünyaya",
    "alt": "Küçük Başlayıp Büyük Düşünen Girişimcilerin Hikâyeleri",
